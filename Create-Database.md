@@ -5,6 +5,7 @@ import sqlite3
 
 conn1 = sqlite3.connect('zhamri.sqlite')
 conn2 = sqlite3.connect('car.db')
+print("Opened database successfully") 
 ```
 
 ### Create a connection to a database that resides in the memory
