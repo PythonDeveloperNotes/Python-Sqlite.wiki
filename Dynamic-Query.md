@@ -1,0 +1,16 @@
+```python
+import sqlite3
+
+def searchInTable(myDB, myTable, columnNameToDisplay, columnNameWhereToSearch, myString):
+    conn = sqlite3.connect(myDB)
+    cur = conn.cursor()
+
+    query = "SELECT {f1} FROM {tn} WHERE {f2} =?".format(f1=columnNameToDisplay, tn=myTable, f2=columnNameWhereToSearch)
+    searchValue = (myString,)
+    data = cur.execute(query, searchValue)
+
+    for row in data:
+        result = row[0]
+
+    return result
+```
