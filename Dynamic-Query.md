@@ -16,6 +16,7 @@ def searchInTable(myDB, myTable, columnNameToDisplay, columnNameWhereToSearch, m
 ```
 
 ## References:
+1. https://stackoverflow.com/questions/37404048/how-do-you-cleanly-pass-column-names-into-cursor-python-sqlite/37404419
 1. https://www.kite.com/python/answers/how-to-bind-variables-to-a-sql-query-in-sqlite3-in-python
 1. https://stackoverflow.com/questions/10195139/how-to-retrieve-sql-result-column-value-using-column-name-in-python
 1. https://stackoverflow.com/questions/34943790/python3-trying-to-execute-sql-query-with-dynamic-column-names
